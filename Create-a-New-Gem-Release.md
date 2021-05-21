@@ -1,4 +1,4 @@
-### Please follow the following steps to create a new gem release:-
+### Please follow the below steps to create a new gem release:-
 
 1. Merge all the necessary release changes to the master branch. Make sure that you have updated the `version.rb` and `Gemfile.lock` files.
 
@@ -25,7 +25,7 @@ Now, To create a release tag with version 1.1.0 execute the command:-
    git tag -a v1.1.0 -m 'Changelog......'
 ```
 
-And now push that tag to the remote git repository by command:-
+And push that tag to the remote git repository by the command:-
 ```
    git push origin v1.1.0
 ```
